@@ -47,4 +47,4 @@
 | updatedAt   | date      | not null              |
 * `reviewId` references `reviews` table
 
-![](https://github.com/Mark-Vasquez/Grumble/blob/main/wiki_images/Screen%20Shot%202021-07-19%20at%208.30.25%20AM.png)
+![](https://github.com/Mark-Vasquez/Grumble-Project/blob/main/wiki_images/Screen%20Shot%202021-07-19%20at%208.30.25%20AM.png)
