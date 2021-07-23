@@ -31,20 +31,9 @@
 | city        | string    | not null              |
 | state       | string    | not null              |
 | zipCode     | string    | not null              |
+| imgURL      | string    | not null              |
 | lat         | decimal   |                       |
 | lng         | decimal   |                       |
 | createdAt   | date      | not null              |
 | updatedAt   | date      | not null              |
 
-## `images`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| reviewId    | integer   | not null, foreign key |
-| imageURL    | string    | not null              |
-| caption     | string    |                       |
-| createdAt   | date      | not null              |
-| updatedAt   | date      | not null              |
-* `reviewId` references `reviews` table
-
-![](https://github.com/Mark-Vasquez/Grumble-Project/blob/main/wiki_images/Screen%20Shot%202021-07-19%20at%208.30.25%20AM.png)
