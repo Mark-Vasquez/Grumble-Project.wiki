@@ -10,5 +10,5 @@ Schema of the PostgreSQL database
 
 ## [Screenshots of the App in Action](./Screenshots-of-App-in-Action)
 
-## [List of Technologies Used] (./List-of-Technologies-Used)
+## [List of Technologies Used](./List-of-Technologies-Used)
 
