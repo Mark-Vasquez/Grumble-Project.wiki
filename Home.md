@@ -8,4 +8,4 @@ List of features needed for the minimum viable product (MVP)
 ## [Database Schema](./database-schema)
 Schema of the PostgreSQL database
 
-## [Screenshots of the App in Action](./)
+## [Screenshots of the App in Action](./Screenshots-of-App-in-Action)
