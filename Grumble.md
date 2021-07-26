@@ -12,3 +12,9 @@ Schema of the PostgreSQL database
 
 ## [List of Technologies Used](./List-of-Technologies-Used)
 
+- React
+- Redux
+- Express
+- Node
+- Sequelize
+
