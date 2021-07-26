@@ -9,3 +9,6 @@ List of features needed for the minimum viable product (MVP)
 Schema of the PostgreSQL database
 
 ## [Screenshots of the App in Action](./Screenshots-of-App-in-Action)
+
+## [List of Technologies Used] (./List-of-Technologies-Used)
+
